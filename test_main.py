@@ -59,6 +59,11 @@ class TestGameFunctions(unittest.TestCase):
         expect=(False,1)
         self.assertEqual(result,expect)
 
+   def test_max_position_char(self):
+        with patch("builtins.input", return_value="b"):
+             result = find_max(2, matrix,"Max")
+        expect=(False,2)
+        self.assertEqual(result,expect) 
     
 if __name__ == "__main__":
     unittest.main()
