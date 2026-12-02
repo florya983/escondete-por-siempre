@@ -52,6 +52,13 @@ class TestGameFunctions(unittest.TestCase):
              result = find_frank(1, matrix, "Frank")
         expect=(True,1)
         self.assertEqual(result,expect)
+
+    def test_frank_position_char(self):
+        with patch("builtins.input", return_value="as"):
+             result = find_frank(1, matrix,"Frank")
+        expect=(False,1)
+        self.assertEqual(result,expect)
+
     
 if __name__ == "__main__":
     unittest.main()
