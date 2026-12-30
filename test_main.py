@@ -23,6 +23,9 @@ class TestGameFunctions(unittest.TestCase):
     def test_position_nine(self):
         self.assertEqual(check_position(9,matrix), "George")
 
+    def test_position_three(self):
+        self.assertEqual(check_position(3,matrix), "Max")
+
     def test_invalid_position(self):
         self.assertIsNone(check_position(10,matrix))
 
