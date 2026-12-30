@@ -32,6 +32,9 @@ class TestGameFunctions(unittest.TestCase):
     def test_negative_position(self):
         self.assertIsNone(check_position(-2,matrix))
 
+    def test_zero_position_(self):
+        self.assertIsNone(check_position(0,matrix))
+
     def test_frank_wrong_position(self):
         with patch("builtins.input", return_value="1"):
              result = find_frank(2, matrix, "Frank")
